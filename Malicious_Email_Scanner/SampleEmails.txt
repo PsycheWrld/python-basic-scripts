@@ -1,0 +1,239 @@
+From: helpdesk@company.com
+Subject: Monthly Maintenance Notification
+
+The IT department will perform maintenance on Friday
+between 8:00 PM and 10:00 PM.
+
+No action is required.
+
+===EMAIL===
+
+From: payroll@gmail.com
+Subject: Verify Your Account
+
+Your payroll account has been suspended.
+
+Click here immediately to verify your account:
+https://secure-payroll-login.com
+
+Failure to comply may result in service interruption.
+
+===EMAIL===
+
+From: support@company.com
+Subject: New Employee Handbook
+
+The updated employee handbook is now available on the
+company intranet.
+
+Thank you.
+
+===EMAIL===
+
+From: jane.smith@gmail.com
+Subject: Urgent Wire Transfer
+
+I am currently in a meeting and need a wire transfer
+processed immediately.
+
+Reply as soon as possible.
+
+===EMAIL===
+
+From: notifications@amazon.com
+Subject: Account Alert
+
+Your account has unusual activity.
+
+Login immediately at:
+https://account-security-check.net
+
+===EMAIL===
+
+From: training@yahoo.com
+Subject: Security Training Material
+
+Please review the attached file.
+
+Attachment: SecurityTraining.zip
+
+===EMAIL===
+
+From: Elizabeth.Cameron@gmail.com
+Subject: Confidential Request
+
+This is confidential.
+
+I need you to purchase $2,000 in gift cards and send me
+the codes immediately.
+
+Do not discuss this request with anyone.
+
+===EMAIL===
+
+From: finance@company.com
+Subject: Quarterly Financial Results
+
+Attached are the quarterly financial statements.
+
+Please review before our next meeting.
+
+===EMAIL===
+
+From: john.brown@outlook.com
+Subject: Invoice Attached
+
+Please process the invoice attached and make payment
+today.
+
+Attachment: Invoice.exe
+
+===EMAIL===
+
+From: security-alert@company.com
+Subject: Password Expires Today
+
+Your password expires today.
+
+Please reset it through the corporate self-service portal.
+
+===EMAIL===
+
+From: benefits@gmail.com
+Subject: Update Payment Information
+
+To avoid disruption of service, update payment
+information immediately.
+
+Click here:
+https://update-benefits-now.com
+
+===EMAIL===
+
+From: Elizabeth.Cameron@company.com
+Subject: Executive Meeting
+
+Reminder that the executive team meeting begins at
+2:00 PM tomorrow.
+
+Conference room details are available on Teams.
+
+===EMAIL===
+
+From: chad.munday@yahoo.com
+Subject: Confidential Acquisition Details
+
+This information is confidential.
+
+Review the attached document immediately.
+
+Attachment: AcquisitionPlan.zip
+
+===EMAIL===
+
+From: studentservices@college.ca
+Subject: Registration Reminder
+
+Winter semester registration opens next week.
+
+Students should review program requirements before
+registering.
+
+===EMAIL===
+
+From: ceo.company@gmail.com
+Subject: Urgent Gift Card Purchase
+
+I am travelling and need several gift cards purchased.
+
+Send the card numbers as soon as possible.
+
+===EMAIL===
+
+From: fakebank@secure-login.com
+Subject: Verify Your Account
+
+Dear Customer,
+
+Your online banking account has been suspended.
+
+Verify your account immediately:
+
+https://secure-banking-login.net
+
+Failure to verify your account within 24 hours will
+result in account suspension.
+
+===EMAIL===
+
+From: John.Brown@gmail.com
+Subject: Wire Transfer Needed
+
+Please process the following wire transfer immediately.
+
+Do not contact anyone regarding this request.
+
+This is confidential.
+
+===EMAIL===
+
+From: announcements@company.com
+Subject: Company Picnic
+
+The annual company picnic will be held next month.
+
+Additional details will be shared soon.
+
+===EMAIL===
+
+From: software@updates.com
+Subject: Security Update
+
+Download the latest security update below:
+
+https://security-download-fast.com
+
+Attachment: update.ps1
+
+===EMAIL===
+
+From: Jane.Smith@consulting-services.net
+Subject: Immediate Attention Required
+
+I need an urgent wire transfer sent today.
+
+This transaction is confidential.
+
+Click here:
+https://wire-transfer-processing.com
+
+Attachment: paymentinstructions.zip
+
+===EMAIL===
+
+From: support@company.com
+Subject: Monthly IT Maintenance Notification
+
+The IT department will perform maintenance this
+Friday evening. Services may be unavailable
+between 8 PM and 10 PM.
+
+===EMAIL===
+
+From: support@company.com
+Subject: Monthly IT Maintenance Notification
+
+The IT department will perform maintenance this
+Friday evening. Services may be unavailable
+between 8 PM and 10 PM.
+
+===EMAIL===
+
+From: John_Macdonald@gmail.com
+Subject: Urgent Wire Transfer Needed
+
+I need you to process a wire transfer immediately.
+The company's future is in jeopardy.
+Reply as soon as possible.
+
+Thank you.
