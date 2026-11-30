@@ -1,24 +1,30 @@
-# python-basic-scripts
-collection of simple python scripts
-1. Rock Paper Scissors Game
-A command‑line game where the user plays Rock‑Paper‑Scissors against the computer.
-Skills demonstrated:
-- Random number generation
-- Conditional logic
-- User input handling
+# Python Portfolio Projects
+This repository contains Python projects that demonstrate automation, data processing, and machine learning concepts.
 
-2. Quiz Game
-A simple quiz program that asks multiple‑choice or true/false questions and tracks the user’s score.
-Skills demonstrated:
-- Lists and dictionaries
-- Loops
-- Score tracking
-- Basic validation
+# Featured Projects
+# Email Scanner
+A Python application that scans and analyzes email content to identify patterns, extract useful information, and automate parts of the review process.
 
-3. Shopping Cart Program
-A basic shopping cart simulation where users can add items, view their cart, and calculate totals.
-Skills demonstrated:
-- Lists
-- Loops
-- Basic arithmetic
-- Menu‑driven programs
+# Skills Demonstrated
+• File handling
+• String processing
+• Data extraction
+• Python automation
+• Problem solving
+_______________________________________________________________________________________
+# Neural Network Visualizer
+A Python-based visualization tool that helps users understand how neural networks are structured and how information flows between layers.
+
+# Skills Demonstrated
+• Machine Learning concepts
+• Data visualization
+• Python programming
+• Algorithm implementation
+• User-focused design
+_______________________________________________________________________________________
+# Technologies Used
+• Python
+• NumPy
+• Matplotlib
+• Standard Library
+
